@@ -4,33 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jyothi Prasad Ramani portfolio</title>
-<meta name="claude:search" content="A personal data science portfolio website with a 3D hero scene of a drone scanning a road for damage. Visitors browse a featured computer vision project with its results and MSc coursework projects grouped by term; each project card tilts in 3D and flips open into a detail panel when clicked. Dark blue design, also called a developer portfolio, CV website or personal homepage.">
+<meta name="claude:search" content="A personal data science portfolio website with a 3D hero scene of a drone scanning a road for damage. Visitors browse a featured computer vision project with its results and MSc coursework projects grouped by term; each project card tilts in 3D and flips open into a detail panel when clicked. Futuristic dark neon design with glowing cyan and violet glass cards, also called a developer portfolio, CV website or personal homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#07101f;--panel:#0d1b33;--panel2:#12274a;--line:#1f3a66;--ink:#eaf1fb;--mute:#9db0cc;--blue:#3b9bff;--deep:#1e6fd9;--hot:#ff6b5a}
+:root{--bg:#05050b;--panel:rgba(255,255,255,.04);--panel2:rgba(34,229,255,.08);--line:rgba(140,160,255,.18);--ink:#eef2ff;--mute:#9aa3c7;--blue:#22e5ff;--deep:#a259ff;--hot:#ff3df2}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+body{margin:0;background:var(--bg) radial-gradient(900px 600px at 85% -10%,rgba(162,89,255,.18),transparent 60%) fixed;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
+h1,h2,h3{font-family:"Chakra Petch",Inter,sans-serif;line-height:1.05;margin:0}
 a{color:inherit}
 .band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);text-decoration:none;font-weight:600;font-size:15px}
-.btn.main{background:var(--blue);border-color:var(--blue);color:#04101f}
+.btn.main{background:linear-gradient(90deg,#22e5ff,#a259ff);border-color:transparent;color:#05050b;box-shadow:0 0 24px rgba(34,229,255,.35)}
+.btn{transition:box-shadow .2s,border-color .2s}.btn:hover{border-color:var(--blue);box-shadow:0 0 18px rgba(34,229,255,.3)}
 .btn:focus-visible,.card:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--panel2);color:var(--mute);font-size:13px;margin:0 6px 6px 0}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--panel2);border:1px solid rgba(34,229,255,.2);color:#9eeefc;font-size:13px;margin:0 6px 6px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:20;background:rgba(7,16,31,.86);backdrop-filter:blur(10px);border-bottom:1px solid #12223f}
+nav{position:sticky;top:0;z-index:20;background:rgba(5,5,11,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(34,229,255,.14)}
 nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
-nav .logo{font:700 18px "Space Grotesk",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
-nav .logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--blue);color:#04101f;font-size:15px}
+nav .logo{font:700 18px "Chakra Petch",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+nav .logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#22e5ff,#a259ff);color:#05050b;font-size:15px;box-shadow:0 0 16px rgba(34,229,255,.5)}
 nav .links{margin-left:auto;display:flex;gap:4px;overflow-x:auto}
 nav .links a{padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap}
 nav .links a:hover{color:var(--ink);background:var(--panel)}
@@ -49,16 +50,18 @@ nav .links a:hover{color:var(--ink);background:var(--panel)}
 </nav>
 
 <style>
-.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 80% 30%,#10305f 0%,#07101f 62%)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(70% 80% at 78% 40%,rgba(34,229,255,.14),transparent 60%),radial-gradient(50% 60% at 10% 90%,rgba(162,89,255,.16),transparent 70%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(34,229,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(34,229,255,.06) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 50% 40%,#000 30%,transparent 75%);pointer-events:none}
+.hero .wrap{position:relative}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:center}
 .hero h1{font-size:clamp(38px,5.4vw,60px);letter-spacing:-.02em}
-.hero .role{font:600 clamp(18px,2vw,22px) "Space Grotesk",sans-serif;color:var(--blue);margin:14px 0 16px}
+.hero .role{font:600 clamp(18px,2vw,22px) "Chakra Petch",sans-serif;color:var(--blue);text-shadow:0 0 18px rgba(34,229,255,.55);margin:14px 0 16px}
 .hero p.lead{color:var(--mute);font-size:17px;max-width:52ch;margin:0 0 24px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:10px}
 .hero .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:24px;color:var(--mute);font-size:15px}
-.hero .meta span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);margin-right:8px;vertical-align:1px}
+.hero .meta span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 10px var(--blue);margin-right:8px;vertical-align:1px}
 .hero .meta .open::before{background:#3ddc84}
-.stage{position:relative;height:clamp(320px,52vh,560px);border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#0b2246,#07101f);border:1px solid #173055}
+.stage{position:relative;height:clamp(320px,52vh,560px);border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#0c0820,#05050b);border:1px solid rgba(34,229,255,.35);box-shadow:0 0 0 1px rgba(162,89,255,.2),0 0 60px -10px rgba(34,229,255,.35)}
 .stage canvas{display:block;width:100%;height:100%}
 .stage .cap{position:absolute;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mute);pointer-events:none}
 .stage .cap b{color:var(--ink);font-weight:600}
@@ -84,11 +87,11 @@ nav .links a:hover{color:var(--ink);background:var(--panel)}
 </header>
 
 <style>
-.stats{background:var(--panel);border-block:1px solid #142a4d}
+.stats{background:rgba(255,255,255,.02);border-block:1px solid rgba(34,229,255,.12)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.stat b{display:block;font:700 clamp(30px,4vw,44px) "Space Grotesk",sans-serif;color:var(--ink)}
+.stat b{display:block;font:700 clamp(30px,4vw,44px) "Chakra Petch",sans-serif;color:var(--ink)}
 .stat span{color:var(--mute);font-size:15px}
-.stat:nth-child(3) b{color:var(--blue)}
+.stat:nth-child(3) b,.stat:nth-child(4) b{background:linear-gradient(90deg,#22e5ff,#a259ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media(max-width:720px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="stats band" style="padding-block:clamp(24px,3vw,40px)">
@@ -106,10 +109,10 @@ nav .links a:hover{color:var(--ink);background:var(--panel)}
 .sub{color:var(--mute);max-width:62ch;margin:0 0 22px}
 .bars{display:grid;gap:14px;margin:18px 0 8px}
 .bar .lab{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
-.bar .lab b{font-family:"Space Grotesk",sans-serif}
-.bar .tr{height:14px;border-radius:7px;background:#10223f;overflow:hidden}
-.bar .fill{height:100%;border-radius:7px;background:#3a5680}
-.bar.win .fill{background:var(--blue)}
+.bar .lab b{font-family:"Chakra Petch",sans-serif}
+.bar .tr{height:14px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden}
+.bar .fill{height:100%;border-radius:7px;background:#4a4f78}
+.bar.win .fill{background:linear-gradient(90deg,#22e5ff,#a259ff);box-shadow:0 0 14px rgba(34,229,255,.6)}
 .bar.win .lab{color:var(--ink);font-weight:600}
 .note{font-size:13px;color:var(--mute)}
 @media(max-width:900px){.feat .wrap{grid-template-columns:minmax(0,1fr)}}
@@ -127,22 +130,22 @@ nav .links a:hover{color:var(--ink);background:var(--panel)}
 </section>
 
 <style>
-.proj{background:linear-gradient(180deg,#07101f,#0a1a33)}
+.proj{background:radial-gradient(60% 50% at 50% 0%,rgba(162,89,255,.10),transparent 70%)}
 .term{margin-top:34px}
 .term h3{font-size:22px;color:var(--mute);font-weight:600;margin-bottom:16px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 @media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
 .tiltwrap{perspective:900px;display:flex}.tiltwrap .card{flex:1}
-.card{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:18px;padding:22px;background:linear-gradient(160deg,#12274a,#0c1a33);transform-style:preserve-3d;transition:transform .25s ease,box-shadow .25s ease;min-height:228px}
-.card:hover{box-shadow:0 24px 50px -18px rgba(0,0,0,.7),0 0 0 1px #2c5694}
-.card .glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(300px circle at var(--gx,50%) var(--gy,50%),rgba(120,180,255,.16),transparent 60%)}
-.card .ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:#0a1a33;border:1px solid var(--line);transform:translateZ(40px);margin-bottom:16px}
-.card h4{font:600 21px/1.15 "Space Grotesk",sans-serif;margin:0 0 8px;transform:translateZ(30px)}
+.card{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:18px;padding:22px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.015));backdrop-filter:blur(10px);transform-style:preserve-3d;transition:transform .25s ease,box-shadow .25s ease;min-height:228px}
+.card:hover{border-color:rgba(34,229,255,.6);box-shadow:0 24px 60px -20px rgba(34,229,255,.45),0 0 30px -8px rgba(162,89,255,.5)}
+.card .glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(300px circle at var(--gx,50%) var(--gy,50%),rgba(34,229,255,.18),transparent 60%)}
+.card .ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(34,229,255,.06);border:1px solid rgba(34,229,255,.3);box-shadow:0 0 18px -4px rgba(34,229,255,.5);transform:translateZ(40px);margin-bottom:16px}
+.card h4{font:600 21px/1.15 "Chakra Petch",sans-serif;margin:0 0 8px;transform:translateZ(30px)}
 .card p{color:var(--mute);margin:0 0 14px;font-size:15px;transform:translateZ(20px)}
 .card .tags{transform:translateZ(14px)}
 .card .open{position:absolute;right:18px;top:20px;font-size:13px;color:var(--blue);transform:translateZ(30px)}
-.card.big{min-height:360px;padding:28px;background:linear-gradient(150deg,#163463,#0c1a33)}
+.card.big{min-height:360px;padding:28px;background:linear-gradient(150deg,rgba(34,229,255,.12),rgba(162,89,255,.10) 60%,rgba(255,255,255,.02));border-color:rgba(34,229,255,.35)}
 .card.big h4{font-size:28px}
 .card.big .ico{width:72px;height:72px}
 </style>
@@ -158,8 +161,8 @@ nav .links a:hover{color:var(--ink);background:var(--panel)}
 <style>
 .skills .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px)}
 .sk{display:grid;gap:18px}
-.sk div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:12px;padding-bottom:16px;border-bottom:1px solid #142a4d}
-.sk b{font:600 16px "Space Grotesk",sans-serif}
+.sk div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:12px;padding-bottom:16px;border-bottom:1px solid rgba(140,160,255,.12)}
+.sk b{font:600 16px "Chakra Petch",sans-serif}
 .sk span{display:flex;flex-wrap:wrap;gap:6px}
 .sk i{font-style:normal;padding:5px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:14px}
 @media(max-width:900px){.skills .wrap{grid-template-columns:minmax(0,1fr)}.sk div{grid-template-columns:minmax(0,1fr)}}
@@ -175,12 +178,13 @@ nav .links a:hover{color:var(--ink);background:var(--panel)}
 </section>
 
 <style>
-.contact{background:var(--blue);color:#04101f}
+.contact{background:linear-gradient(120deg,rgba(34,229,255,.16),rgba(162,89,255,.2));border-top:1px solid rgba(34,229,255,.3);color:var(--ink)}
 .contact .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
 .contact h2{font-size:clamp(32px,4vw,46px)}
 .contact p{margin:10px 0 0;font-size:17px;max-width:52ch}
 .contact .btns{display:flex;flex-wrap:wrap;gap:10px}
-.contact .btn{background:#04101f;color:#eaf1fb;border-color:#04101f}
+.contact .btn{background:rgba(5,5,11,.6)}
+.contact .mail{color:var(--blue)}
 .contact .mail{font-weight:600}
 footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;text-align:center}
 </style>
@@ -200,24 +204,24 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;text-align:ce
 <footer>Jyothi Prasad Ramani · MSc Data Science, University of Roehampton · Projects from github.com/jprasad888</footer>
 
 <style>
-.ov{position:fixed;inset:0;z-index:50;background:rgba(3,8,18,.72);backdrop-filter:blur(4px);opacity:0;transition:opacity .45s ease}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(3,3,10,.78);backdrop-filter:blur(4px);opacity:0;transition:opacity .45s ease}
 .ov.on{opacity:1}
 .fl{position:fixed;z-index:51;perspective:1400px;transition:left .65s cubic-bezier(.2,.8,.2,1),top .65s cubic-bezier(.2,.8,.2,1),width .65s cubic-bezier(.2,.8,.2,1),height .65s cubic-bezier(.2,.8,.2,1)}
 .fl .in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.3,.7,.2,1)}
 .fl.flip .in{transform:rotateY(180deg)}
 .fl .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;overflow:hidden}
-.fl .front .card{height:100%;min-height:0}
-.fl .back{transform:rotateY(180deg);background:linear-gradient(160deg,#13294d,#0a1730);border:1px solid #2a4f86;display:flex;flex-direction:column}
+.fl .front .card{height:100%;min-height:0;background:#0d0b1c}
+.fl .back{transform:rotateY(180deg);background:linear-gradient(160deg,#151033,#07060f);border:1px solid rgba(34,229,255,.45);box-shadow:0 0 60px -10px rgba(34,229,255,.4);display:flex;flex-direction:column}
 .dt{overflow:auto;padding:clamp(20px,3vw,32px);flex:1}
 .dt h3{font-size:clamp(26px,3vw,34px);margin:6px 0 10px}
 .dt .lead{color:var(--mute);margin:0 0 18px}
-.dt h5{font:600 15px "Space Grotesk",sans-serif;color:var(--blue);margin:20px 0 8px}
+.dt h5{font:600 15px "Chakra Petch",sans-serif;color:var(--blue);margin:20px 0 8px}
 .dt ul{margin:0;padding-left:20px}
 .dt li{margin-bottom:6px}
 .dt .files{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
-.dt .files span{padding:8px 12px;border-radius:10px;background:#0a1730;border:1px solid var(--line);font-size:14px}
+.dt .files span{padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-size:14px}
 .dt .bar{margin-bottom:10px}
-.dbar{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:14px clamp(20px,3vw,32px);border-top:1px solid #1f3a66;background:#0a1730}
+.dbar{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:14px clamp(20px,3vw,32px);border-top:1px solid rgba(34,229,255,.2);background:rgba(0,0,0,.3)}
 .x{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:22px;cursor:pointer}
 </style>
 
@@ -225,13 +229,13 @@ footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;text-align:ce
 <script>
 {
 const ICON={
-  drone:'<svg width="70%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.4" stroke-linecap="round"><rect x="18" y="20" width="12" height="8" rx="3" fill="#3b9bff22"/><path d="M18 22 9 13M30 22l9-9M18 26l-9 9M30 26l9 9"/><circle cx="9" cy="13" r="5"/><circle cx="39" cy="13" r="5"/><circle cx="9" cy="35" r="5"/><circle cx="39" cy="35" r="5"/></svg>',
-  chart:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="3" stroke-linecap="round"><path d="M8 40h32"/><path d="M14 34V24M22 34V14M30 34V20M38 34V9"/></svg>',
-  sigma:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M36 10H12l13 14-13 14h24"/></svg>',
-  brain:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="14" r="4"/><circle cx="12" cy="34" r="4"/><circle cx="36" cy="24" r="4"/><circle cx="24" cy="10" r="3"/><circle cx="24" cy="38" r="3"/><path d="M16 14 32 23M16 34l16-9M24 13v22"/></svg>',
-  sat:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.6" stroke-linejoin="round"><rect x="19" y="19" width="10" height="10" transform="rotate(45 24 24)"/><path d="M9 9l8 8M31 31l8 8"/><rect x="4" y="6" width="9" height="6" transform="rotate(45 8.5 9)"/><rect x="35" y="36" width="9" height="6" transform="rotate(45 39.5 39)"/><path d="M30 12a8 8 0 0 1 6 6M30 6a14 14 0 0 1 12 12"/></svg>',
-  map:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.6" stroke-linejoin="round"><path d="M6 12l12-4 12 4 12-4v28l-12 4-12-4-12 4z"/><path d="M18 8v28M30 12v28"/><circle cx="36" cy="20" r="2" fill="#3b9bff"/></svg>',
-  net:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.6"><rect x="6" y="8" width="10" height="32" rx="3"/><rect x="20" y="13" width="9" height="22" rx="3"/><rect x="33" y="18" width="9" height="12" rx="3"/><path d="M16 24h4M29 24h4"/></svg>'
+  drone:'<svg width="70%" viewBox="0 0 48 48" fill="none" stroke="#22e5ff" stroke-width="2.4" stroke-linecap="round"><rect x="18" y="20" width="12" height="8" rx="3" fill="#22e5ff22"/><path d="M18 22 9 13M30 22l9-9M18 26l-9 9M30 26l9 9"/><circle cx="9" cy="13" r="5"/><circle cx="39" cy="13" r="5"/><circle cx="9" cy="35" r="5"/><circle cx="39" cy="35" r="5"/></svg>',
+  chart:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#22e5ff" stroke-width="3" stroke-linecap="round"><path d="M8 40h32"/><path d="M14 34V24M22 34V14M30 34V20M38 34V9"/></svg>',
+  sigma:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#22e5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M36 10H12l13 14-13 14h24"/></svg>',
+  brain:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#22e5ff" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="14" r="4"/><circle cx="12" cy="34" r="4"/><circle cx="36" cy="24" r="4"/><circle cx="24" cy="10" r="3"/><circle cx="24" cy="38" r="3"/><path d="M16 14 32 23M16 34l16-9M24 13v22"/></svg>',
+  sat:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#22e5ff" stroke-width="2.6" stroke-linejoin="round"><rect x="19" y="19" width="10" height="10" transform="rotate(45 24 24)"/><path d="M9 9l8 8M31 31l8 8"/><rect x="4" y="6" width="9" height="6" transform="rotate(45 8.5 9)"/><rect x="35" y="36" width="9" height="6" transform="rotate(45 39.5 39)"/><path d="M30 12a8 8 0 0 1 6 6M30 6a14 14 0 0 1 12 12"/></svg>',
+  map:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#22e5ff" stroke-width="2.6" stroke-linejoin="round"><path d="M6 12l12-4 12 4 12-4v28l-12 4-12-4-12 4z"/><path d="M18 8v28M30 12v28"/><circle cx="36" cy="20" r="2" fill="#22e5ff"/></svg>',
+  net:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#22e5ff" stroke-width="2.6"><rect x="6" y="8" width="10" height="32" rx="3"/><rect x="20" y="13" width="9" height="22" rx="3"/><rect x="33" y="18" width="9" height="12" rx="3"/><path d="M16 24h4M29 24h4"/></svg>'
 };
 
 const FEAT={id:'uav-road-damage-app',icon:'drone',title:'uav-road-damage-app',short:'Drone road-damage detection with RT-DETR-L, a Flask web app, notebooks and automated tests.',
@@ -355,34 +359,35 @@ if(window.THREE){try{
   const R=new THREE.WebGLRenderer({antialias:true,alpha:true});
   R.setPixelRatio(Math.min(devicePixelRatio,2));
   stage.prepend(R.domElement);
-  const S=new THREE.Scene();S.fog=new THREE.Fog(0x07101f,14,34);
+  const S=new THREE.Scene();S.fog=new THREE.Fog(0x05050b,12,32);
   const C=new THREE.PerspectiveCamera(42,1,0.1,100);
-  S.add(new THREE.HemisphereLight(0xbcd8ff,0x0a1530,0.9));
+  S.add(new THREE.HemisphereLight(0xc9b8ff,0x05050b,0.8));
   const sun=new THREE.DirectionalLight(0xffffff,0.9);sun.position.set(5,10,4);S.add(sun);
 
-  const ground=new THREE.Mesh(new THREE.PlaneGeometry(60,80),new THREE.MeshLambertMaterial({color:0x0c1d38}));
+  const ground=new THREE.Mesh(new THREE.PlaneGeometry(60,80),new THREE.MeshLambertMaterial({color:0x07060f}));
   ground.rotation.x=-Math.PI/2;ground.position.y=-0.01;S.add(ground);
-  const road=new THREE.Mesh(new THREE.PlaneGeometry(6,80),new THREE.MeshLambertMaterial({color:0x26324a}));
+  const grid=new THREE.GridHelper(80,80,0xa259ff,0x2a1f55);grid.position.y=0.002;S.add(grid);
+  const road=new THREE.Mesh(new THREE.PlaneGeometry(6,80),new THREE.MeshLambertMaterial({color:0x14122a}));
   road.rotation.x=-Math.PI/2;S.add(road);
-  for(const x of[-3.05,3.05]){const e=new THREE.Mesh(new THREE.BoxGeometry(0.1,0.02,80),new THREE.MeshBasicMaterial({color:0x8fa6c8}));e.position.set(x,0.01,0);S.add(e)}
+  for(const x of[-3.05,3.05]){const e=new THREE.Mesh(new THREE.BoxGeometry(0.1,0.02,80),new THREE.MeshBasicMaterial({color:0xff3df2}));e.position.set(x,0.01,0);S.add(e)}
 
   const movers=[];
-  const dashM=new THREE.MeshBasicMaterial({color:0xdfe7f3});
+  const dashM=new THREE.MeshBasicMaterial({color:0x22e5ff});
   for(let i=0;i<14;i++){const d=new THREE.Mesh(new THREE.BoxGeometry(0.14,0.02,1.2),dashM);d.position.set(0,0.012,-30+i*3);S.add(d);movers.push({o:d})}
 
   function label(text,col){
     const cv=document.createElement('canvas');cv.width=256;cv.height=64;const g=cv.getContext('2d');
-    g.fillStyle=col;g.fillRect(0,0,256,64);g.fillStyle='#04101f';g.font='600 30px Inter, sans-serif';g.fillText(text,14,43);
+    g.fillStyle=col;g.fillRect(0,0,256,64);g.fillStyle='#05050b';g.font='600 30px Inter, sans-serif';g.fillText(text,14,43);
     const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),transparent:true,depthTest:false}));
     sp.scale.set(1.6,0.4,1);return sp;
   }
-  const crackM=new THREE.LineBasicMaterial({color:0x0b1220});
-  const DMG=[['Pothole 0.81',0xff6b5a,'#ff6b5a','p'],['Crack 0.74',0x3b9bff,'#3b9bff','c'],['Alligator 0.68',0xff6b5a,'#ff6b5a','a'],['Crack 0.77',0x3b9bff,'#3b9bff','c'],['Repair 0.70',0x7cc4ff,'#7cc4ff','r']];
+  const crackM=new THREE.LineBasicMaterial({color:0x000000});
+  const DMG=[['Pothole 0.81',0xff3df2,'#ff3df2','p'],['Crack 0.74',0x22e5ff,'#22e5ff','c'],['Alligator 0.68',0xa259ff,'#a259ff','a'],['Crack 0.77',0x22e5ff,'#22e5ff','c'],['Repair 0.70',0x7dffb0,'#7dffb0','r']];
   DMG.forEach(([t,hex,css,k],i)=>{
     const grp=new THREE.Group();
     let w=1.4,d=1.4;
-    if(k==='p'){const h=new THREE.Mesh(new THREE.CircleGeometry(0.45,24),new THREE.MeshBasicMaterial({color:0x0b1220}));h.rotation.x=-Math.PI/2;h.position.y=0.015;grp.add(h);w=d=1.2}
-    else if(k==='r'){const h=new THREE.Mesh(new THREE.PlaneGeometry(1.3,0.9),new THREE.MeshLambertMaterial({color:0x354560}));h.rotation.x=-Math.PI/2;h.position.y=0.014;grp.add(h);w=1.6;d=1.2}
+    if(k==='p'){const h=new THREE.Mesh(new THREE.CircleGeometry(0.45,24),new THREE.MeshBasicMaterial({color:0x000000}));h.rotation.x=-Math.PI/2;h.position.y=0.015;grp.add(h);w=d=1.2}
+    else if(k==='r'){const h=new THREE.Mesh(new THREE.PlaneGeometry(1.3,0.9),new THREE.MeshLambertMaterial({color:0x2a2550}));h.rotation.x=-Math.PI/2;h.position.y=0.014;grp.add(h);w=1.6;d=1.2}
     else{
       const n=k==='a'?5:1;
       for(let j=0;j<n;j++){const pts=[];let x=-0.7,z=(j-n/2)*0.2+(Math.random()-0.5)*0.2;for(let s=0;s<9;s++){pts.push(new THREE.Vector3(x,0.016,z));x+=0.18;z+=(Math.random()-0.5)*0.3}grp.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),crackM))}
@@ -397,19 +402,19 @@ if(window.THREE){try{
   });
 
   const drone=new THREE.Group();
-  const bodyM=new THREE.MeshStandardMaterial({color:0xe6edf7,roughness:0.5,metalness:0.2});
+  const bodyM=new THREE.MeshStandardMaterial({color:0x1a1830,roughness:0.35,metalness:0.7,emissive:0x0a0820});
   drone.add(new THREE.Mesh(new THREE.BoxGeometry(0.7,0.18,0.7),bodyM));
   const cam=new THREE.Mesh(new THREE.SphereGeometry(0.13,16,12),new THREE.MeshStandardMaterial({color:0x10203d,roughness:0.3}));cam.position.y=-0.14;drone.add(cam);
   const rotors=[];
   for(const[sx,sz]of[[1,1],[1,-1],[-1,1],[-1,-1]]){
     const arm=new THREE.Mesh(new THREE.BoxGeometry(0.9,0.06,0.08),bodyM);arm.position.set(sx*0.4,0.02,sz*0.4);arm.rotation.y=sx*sz>0?-Math.PI/4:Math.PI/4;drone.add(arm);
-    const hub=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,0.12,12),new THREE.MeshStandardMaterial({color:0x1e6fd9}));hub.position.set(sx*0.72,0.08,sz*0.72);drone.add(hub);
-    const r=new THREE.Mesh(new THREE.CylinderGeometry(0.42,0.42,0.01,24),new THREE.MeshBasicMaterial({color:0x9ec9ff,transparent:true,opacity:0.28}));r.position.set(sx*0.72,0.15,sz*0.72);drone.add(r);rotors.push(r);
+    const hub=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,0.12,12),new THREE.MeshBasicMaterial({color:0xa259ff}));hub.position.set(sx*0.72,0.08,sz*0.72);drone.add(hub);
+    const r=new THREE.Mesh(new THREE.CylinderGeometry(0.42,0.42,0.01,24),new THREE.MeshBasicMaterial({color:0x22e5ff,transparent:true,opacity:0.3}));r.position.set(sx*0.72,0.15,sz*0.72);drone.add(r);rotors.push(r);
   }
-  const led=new THREE.Mesh(new THREE.SphereGeometry(0.05,8,8),new THREE.MeshBasicMaterial({color:0x3ddc84}));led.position.set(0,0.1,0.36);drone.add(led);
-  const cone=new THREE.Mesh(new THREE.ConeGeometry(2.1,3.2,32,1,true),new THREE.MeshBasicMaterial({color:0x3b9bff,transparent:true,opacity:0.1,side:THREE.DoubleSide,depthWrite:false}));
+  const led=new THREE.Mesh(new THREE.SphereGeometry(0.05,8,8),new THREE.MeshBasicMaterial({color:0xff3df2}));led.position.set(0,0.1,0.36);drone.add(led);
+  const cone=new THREE.Mesh(new THREE.ConeGeometry(2.1,3.2,32,1,true),new THREE.MeshBasicMaterial({color:0x22e5ff,transparent:true,opacity:0.13,side:THREE.DoubleSide,depthWrite:false}));
   cone.position.y=-1.65;drone.add(cone);
-  const ring=new THREE.Mesh(new THREE.RingGeometry(1.95,2.1,48),new THREE.MeshBasicMaterial({color:0x3b9bff,transparent:true,opacity:0.5,side:THREE.DoubleSide}));
+  const ring=new THREE.Mesh(new THREE.RingGeometry(1.95,2.1,48),new THREE.MeshBasicMaterial({color:0x22e5ff,transparent:true,opacity:0.8,side:THREE.DoubleSide}));
   ring.rotation.x=-Math.PI/2;S.add(ring);
   drone.position.set(0,3.3,0);S.add(drone);
 
@@ -446,7 +451,7 @@ if(window.THREE){try{
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-}catch(err){stage.style.background='radial-gradient(circle at 50% 40%,#1e6fd9,#07101f 70%)'}}
+}catch(err){stage.style.background='radial-gradient(circle at 50% 40%,#22e5ff55,#05050b 70%)'}}
 }
 </script>
 </body>
