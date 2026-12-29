@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jyothi Prasad Ramani portfolio</title>
+<meta name="claude:search" content="A personal data science portfolio website with a 3D hero scene of a drone scanning a road for damage. Visitors browse a featured computer vision project with its results and MSc coursework projects grouped by term; each project card tilts in 3D and flips open into a detail panel when clicked. Dark blue design, also called a developer portfolio, CV website or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07101f;--panel:#0d1b33;--panel2:#12274a;--line:#1f3a66;--ink:#eaf1fb;--mute:#9db0cc;--blue:#3b9bff;--deep:#1e6fd9;--hot:#ff6b5a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);text-decoration:none;font-weight:600;font-size:15px}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#04101f}
+.btn:focus-visible,.card:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--panel2);color:var(--mute);font-size:13px;margin:0 6px 6px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:rgba(7,16,31,.86);backdrop-filter:blur(10px);border-bottom:1px solid #12223f}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+nav .logo{font:700 18px "Space Grotesk",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+nav .logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--blue);color:#04101f;font-size:15px}
+nav .links{margin-left:auto;display:flex;gap:4px;overflow-x:auto}
+nav .links a{padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--mute);font-size:15px;white-space:nowrap}
+nav .links a:hover{color:var(--ink);background:var(--panel)}
+@media(max-width:640px){nav .logo span{display:none}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><b>JP</b><span>Jyothi Prasad Ramani</span></a>
+    <div class="links">
+      <a href="#featured">Featured</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 80% 30%,#10305f 0%,#07101f 62%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(38px,5.4vw,60px);letter-spacing:-.02em}
+.hero .role{font:600 clamp(18px,2vw,22px) "Space Grotesk",sans-serif;color:var(--blue);margin:14px 0 16px}
+.hero p.lead{color:var(--mute);font-size:17px;max-width:52ch;margin:0 0 24px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:24px;color:var(--mute);font-size:15px}
+.hero .meta span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);margin-right:8px;vertical-align:1px}
+.hero .meta .open::before{background:#3ddc84}
+.stage{position:relative;height:clamp(320px,52vh,560px);border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#0b2246,#07101f);border:1px solid #173055}
+.stage canvas{display:block;width:100%;height:100%}
+.stage .cap{position:absolute;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mute);pointer-events:none}
+.stage .cap b{color:var(--ink);font-weight:600}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Jyothi Prasad Ramani</h1>
+      <div class="role">Data Science · Machine Learning · Computer Vision</div>
+      <p class="lead">MSc Data Science student at the University of Roehampton, London. I build deep learning systems end to end, from training and evaluation to a working web app, like the drone road-damage detector on the right.</p>
+      <div class="cta">
+        <a class="btn main" href="#projects">View projects</a>
+        <a class="btn" href="https://github.com/jprasad888" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/jyothi-prasad-r-a11905214/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="meta"><span>London, UK</span><span class="open">Open to graduate roles</span></div>
+    </div>
+    <div class="stage" id="stage" aria-label="3D scene: a drone scanning a road and marking cracks and potholes">
+      <div class="cap"><span><b>uav-road-damage-app</b> · RT-DETR-L on UAV-PDD2023</span><span>Drag to look around</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.stats{background:var(--panel);border-block:1px solid #142a4d}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.stat b{display:block;font:700 clamp(30px,4vw,44px) "Space Grotesk",sans-serif;color:var(--ink)}
+.stat span{color:var(--mute);font-size:15px}
+.stat:nth-child(3) b{color:var(--blue)}
+@media(max-width:720px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats band" style="padding-block:clamp(24px,3vw,40px)">
+  <div class="wrap">
+    <div class="stat"><b>7</b><span>project repositories on GitHub</span></div>
+    <div class="stat"><b>6</b><span>MSc modules, all with code</span></div>
+    <div class="stat"><b>0.221</b><span>test mAP@0.5, best of 3 models</span></div>
+    <div class="stat"><b>38%</b><span>of small damage found (YOLOv8n: 4.5%)</span></div>
+  </div>
+</section>
+
+<style>
+.feat .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.sechead{font-size:clamp(32px,4vw,46px);margin-bottom:14px}
+.sub{color:var(--mute);max-width:62ch;margin:0 0 22px}
+.bars{display:grid;gap:14px;margin:18px 0 8px}
+.bar .lab{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
+.bar .lab b{font-family:"Space Grotesk",sans-serif}
+.bar .tr{height:14px;border-radius:7px;background:#10223f;overflow:hidden}
+.bar .fill{height:100%;border-radius:7px;background:#3a5680}
+.bar.win .fill{background:var(--blue)}
+.bar.win .lab{color:var(--ink);font-weight:600}
+.note{font-size:13px;color:var(--mute)}
+@media(max-width:900px){.feat .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="feat band" id="featured">
+  <div class="wrap">
+    <div>
+      <h2 class="sechead">Drone road-damage detection</h2>
+      <p class="sub">Finds six types of road damage (longitudinal, transverse, oblique and alligator cracks, repairs and potholes) in top-down drone images. I fine-tuned the RT-DETR-L transformer detector, compared it fairly with two YOLOv8 models and shipped it as a Flask web app with automated tests.</p>
+      <div class="bars" id="bars"></div>
+      <p class="note">mAP@0.5 on a sealed test split of 360 images never used in training (validation: 0.307 vs 0.247). Honest limit: it still misses most potholes.</p>
+    </div>
+    <div id="featCard"></div>
+  </div>
+</section>
+
+<style>
+.proj{background:linear-gradient(180deg,#07101f,#0a1a33)}
+.term{margin-top:34px}
+.term h3{font-size:22px;color:var(--mute);font-weight:600;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.grid{grid-template-columns:minmax(0,1fr)}}
+.tiltwrap{perspective:900px;display:flex}.tiltwrap .card{flex:1}
+.card{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;border:1px solid var(--line);border-radius:18px;padding:22px;background:linear-gradient(160deg,#12274a,#0c1a33);transform-style:preserve-3d;transition:transform .25s ease,box-shadow .25s ease;min-height:228px}
+.card:hover{box-shadow:0 24px 50px -18px rgba(0,0,0,.7),0 0 0 1px #2c5694}
+.card .glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(300px circle at var(--gx,50%) var(--gy,50%),rgba(120,180,255,.16),transparent 60%)}
+.card .ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:#0a1a33;border:1px solid var(--line);transform:translateZ(40px);margin-bottom:16px}
+.card h4{font:600 21px/1.15 "Space Grotesk",sans-serif;margin:0 0 8px;transform:translateZ(30px)}
+.card p{color:var(--mute);margin:0 0 14px;font-size:15px;transform:translateZ(20px)}
+.card .tags{transform:translateZ(14px)}
+.card .open{position:absolute;right:18px;top:20px;font-size:13px;color:var(--blue);transform:translateZ(30px)}
+.card.big{min-height:360px;padding:28px;background:linear-gradient(150deg,#163463,#0c1a33)}
+.card.big h4{font-size:28px}
+.card.big .ico{width:72px;height:72px}
+</style>
+<section class="proj band" id="projects">
+  <div class="wrap">
+    <h2 class="sechead">MSc coursework projects</h2>
+    <p class="sub">One repository per module of my MSc Data Science at the University of Roehampton. Click any card to open it.</p>
+    <div class="term"><h3>Term 1</h3><div class="grid" id="t1"></div></div>
+    <div class="term"><h3>Term 2</h3><div class="grid" id="t2"></div></div>
+  </div>
+</section>
+
+<style>
+.skills .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px)}
+.sk{display:grid;gap:18px}
+.sk div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:12px;padding-bottom:16px;border-bottom:1px solid #142a4d}
+.sk b{font:600 16px "Space Grotesk",sans-serif}
+.sk span{display:flex;flex-wrap:wrap;gap:6px}
+.sk i{font-style:normal;padding:5px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-size:14px}
+@media(max-width:900px){.skills .wrap{grid-template-columns:minmax(0,1fr)}.sk div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="skills band" id="skills">
+  <div class="wrap">
+    <div>
+      <h2 class="sechead">Skills</h2>
+      <p class="sub">Tools I have used in my projects and coursework, grouped by what they are for.</p>
+    </div>
+    <div class="sk" id="sk"></div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--blue);color:#04101f}
+.contact .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.contact h2{font-size:clamp(32px,4vw,46px)}
+.contact p{margin:10px 0 0;font-size:17px;max-width:52ch}
+.contact .btns{display:flex;flex-wrap:wrap;gap:10px}
+.contact .btn{background:#04101f;color:#eaf1fb;border-color:#04101f}
+.contact .mail{font-weight:600}
+footer{padding:22px max(5vw,16px);color:var(--mute);font-size:14px;text-align:center}
+</style>
+<section class="contact band" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's work together</h2>
+      <p>Looking for graduate roles and internships in Data Science, Machine Learning and Computer Vision in London. Email: <span class="mail">jyothiprasad488@gmail.com</span></p>
+    </div>
+    <div class="btns">
+      <a class="btn" href="https://www.linkedin.com/in/jyothi-prasad-r-a11905214/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/jprasad888" target="_blank" rel="noopener">GitHub</a>
+      <button class="btn" id="copyMail" type="button">Copy email</button>
+    </div>
+  </div>
+</section>
+<footer>Jyothi Prasad Ramani · MSc Data Science, University of Roehampton · Projects from github.com/jprasad888</footer>
+
+<style>
+.ov{position:fixed;inset:0;z-index:50;background:rgba(3,8,18,.72);backdrop-filter:blur(4px);opacity:0;transition:opacity .45s ease}
+.ov.on{opacity:1}
+.fl{position:fixed;z-index:51;perspective:1400px;transition:left .65s cubic-bezier(.2,.8,.2,1),top .65s cubic-bezier(.2,.8,.2,1),width .65s cubic-bezier(.2,.8,.2,1),height .65s cubic-bezier(.2,.8,.2,1)}
+.fl .in{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.3,.7,.2,1)}
+.fl.flip .in{transform:rotateY(180deg)}
+.fl .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;overflow:hidden}
+.fl .front .card{height:100%;min-height:0}
+.fl .back{transform:rotateY(180deg);background:linear-gradient(160deg,#13294d,#0a1730);border:1px solid #2a4f86;display:flex;flex-direction:column}
+.dt{overflow:auto;padding:clamp(20px,3vw,32px);flex:1}
+.dt h3{font-size:clamp(26px,3vw,34px);margin:6px 0 10px}
+.dt .lead{color:var(--mute);margin:0 0 18px}
+.dt h5{font:600 15px "Space Grotesk",sans-serif;color:var(--blue);margin:20px 0 8px}
+.dt ul{margin:0;padding-left:20px}
+.dt li{margin-bottom:6px}
+.dt .files{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.dt .files span{padding:8px 12px;border-radius:10px;background:#0a1730;border:1px solid var(--line);font-size:14px}
+.dt .bar{margin-bottom:10px}
+.dbar{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:14px clamp(20px,3vw,32px);border-top:1px solid #1f3a66;background:#0a1730}
+.x{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:22px;cursor:pointer}
+</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const ICON={
+  drone:'<svg width="70%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.4" stroke-linecap="round"><rect x="18" y="20" width="12" height="8" rx="3" fill="#3b9bff22"/><path d="M18 22 9 13M30 22l9-9M18 26l-9 9M30 26l9 9"/><circle cx="9" cy="13" r="5"/><circle cx="39" cy="13" r="5"/><circle cx="9" cy="35" r="5"/><circle cx="39" cy="35" r="5"/></svg>',
+  chart:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="3" stroke-linecap="round"><path d="M8 40h32"/><path d="M14 34V24M22 34V14M30 34V20M38 34V9"/></svg>',
+  sigma:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M36 10H12l13 14-13 14h24"/></svg>',
+  brain:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="14" r="4"/><circle cx="12" cy="34" r="4"/><circle cx="36" cy="24" r="4"/><circle cx="24" cy="10" r="3"/><circle cx="24" cy="38" r="3"/><path d="M16 14 32 23M16 34l16-9M24 13v22"/></svg>',
+  sat:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.6" stroke-linejoin="round"><rect x="19" y="19" width="10" height="10" transform="rotate(45 24 24)"/><path d="M9 9l8 8M31 31l8 8"/><rect x="4" y="6" width="9" height="6" transform="rotate(45 8.5 9)"/><rect x="35" y="36" width="9" height="6" transform="rotate(45 39.5 39)"/><path d="M30 12a8 8 0 0 1 6 6M30 6a14 14 0 0 1 12 12"/></svg>',
+  map:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.6" stroke-linejoin="round"><path d="M6 12l12-4 12 4 12-4v28l-12 4-12-4-12 4z"/><path d="M18 8v28M30 12v28"/><circle cx="36" cy="20" r="2" fill="#3b9bff"/></svg>',
+  net:'<svg width="62%" viewBox="0 0 48 48" fill="none" stroke="#3b9bff" stroke-width="2.6"><rect x="6" y="8" width="10" height="32" rx="3"/><rect x="20" y="13" width="9" height="22" rx="3"/><rect x="33" y="18" width="9" height="12" rx="3"/><path d="M16 24h4M29 24h4"/></svg>'
+};
+
+const FEAT={id:'uav-road-damage-app',icon:'drone',title:'uav-road-damage-app',short:'Drone road-damage detection with RT-DETR-L, a Flask web app, notebooks and automated tests.',
+  tags:['PyTorch','RT-DETR','Flask','Object detection'],
+  lead:'A research prototype that helps a person decide which drone images of roads to inspect first. It finds six damage types in top-down UAV images.',
+  points:['Fine-tuned RT-DETR-L on UAV-PDD2023 drone photos (about 30 m above roads)','Compared it with YOLOv8n and YOLOv8s using one shared evaluator and a sealed test split','Tried sliced (SAHI-style) inference and an FP16 speed-up for small damage','Built a Flask app: upload a drone image, get boxes, confidence and an annotated image, plus a JSON API','Automated tests for valid and invalid inputs, and CPU timing','Can run in GitHub Codespaces with nothing to install'],
+  files:['app.py','inference.py','model/','notebooks/ (Milestone 2, 3)','results/','tests/','scripts/cpu_timing.py','static/samples/'],
+  results:true};
+
+const MODS=[
+ {term:1,id:'Data-Analytics-Coursework',icon:'chart',title:'Data Analytics',short:'Predicting student exam scores with regression, Random Forest, K-Means and PCA.',tags:['pandas','scikit-learn','Seaborn'],
+  lead:'Two assignments: planning a data analytics project, then building and comparing predictive models in Python.',
+  points:['Assignment 1: analytics project plan and blueprint report','Assignment 2: exploratory data analysis of student exam scores','Linear and Logistic Regression, Decision Tree and Random Forest models compared','K-Means clustering and PCA'],
+  files:['Assignment-1/ report, blueprint','Assignment-2/ notebook, report, data']},
+ {term:1,id:'Mathematics-For-DS-Coursework',icon:'sigma',title:'Mathematics for Data Science',short:'Probability distributions and hypothesis testing on real public datasets.',tags:['SciPy','SymPy','pandas'],
+  lead:'Two assignments applying probability and statistics to real-world data in Python.',
+  points:['Assignment 1: WHO estimates of drug-resistant tuberculosis (MDR/RR-TB) burden, modelled with Normal and Poisson distributions','Assignment 2: gender pay gap and HR datasets, one-sample t-tests and the Normal distribution','Symbolic maths with SymPy'],
+  files:['Assignment-1/ notebook, report, data','Assignment-2/ notebook, report, data']},
+ {term:1,id:'Machine-Learning-Coursework',icon:'net',title:'Machine Learning',short:'Regression models and a CNN for image classification on STL-10.',tags:['scikit-learn','TensorFlow','Keras'],
+  lead:'Three assignments, from classic regression to deep learning for images.',
+  points:['Assignment 1: Linear Regression, Decision Tree and Random Forest with cross-validation and pipelines, plus a video presentation','Assignment 2: a convolutional neural network on STL-10 in TensorFlow/Keras, with a Decision Tree baseline','Assignment 3: written machine learning report'],
+  files:['Assignment-1/ notebook, report, video, data','Assignment-2/ CNN notebook','Assignment-3/ report']},
+ {term:2,id:'Applications-of-DS-Coursework',icon:'sat',title:'Applications of Data Science',short:'Finding urban infrastructure in satellite images with hand-written MATLAB models, plus weekly labs.',tags:['MATLAB','Image processing'],
+  lead:'Portfolio coursework on Problem 2: urban infrastructure from satellite images, done as a team of four with individual reports.',
+  points:['All models hand-written in MATLAB, without built-in machine learning functions','Logistic regression chosen as the best model, weighing accuracy, code complexity and explainability','Explained with XAI methods and presented in a group mid-term presentation','Weekly image-processing labs, Weeks 2 to 8'],
+  files:['Assignments/Sprint/ Briefs, Code, PROJECT, Report','Assignments/Final/','Lab_Notes_.pdf','Weekly labs (Weeks 2–8)']},
+ {term:2,id:'Data-Visualisation-Coursework',icon:'map',title:'Data Visualisation',short:'European airport passenger traffic, explored through visual analysis.',tags:['Python','Jupyter','LaTeX'],
+  lead:'Visual analysis of European airport and air passenger traffic, with a Jupyter notebook, a report and weekly Overleaf notes.',
+  points:['Coursework on the European_Airport_Traffic dataset, including 3D visualisations','Report written in Overleaf (LaTeX)','Weekly notes for weeks 2 to 11'],
+  files:['Assignment Briefs/','Code/','Report/','OverLeaf 2-11Weeks.pdf']},
+ {term:2,id:'Deep-Learning-Applications',icon:'brain',title:'Deep Learning Applications',short:'Road-damage detection milestones, face recognition apps and satellite building segmentation.',tags:['PyTorch','Computer vision'],
+  lead:'The home of my deep learning module: the road-damage project milestones and other computer vision notebooks.',
+  points:['Milestones 1 to 4: proposal, model and baselines, Flask app and testing, final report','Face recognition training and app, and a face verification app','Satellite building segmentation notebook','Demo notebooks'],
+  files:["Demo's/",'MILESTONES/ Milestone-1 to 4','satellite_building_segmentation.ipynb','face_verification_app.ipynb']}
+];
+
+const RES=[['YOLOv8s',0.197],['YOLOv8n (baseline)',0.203],['RT-DETR-L (deployed)',0.221]];
+const SK=[['Languages',['Python','MATLAB','LaTeX']],['Machine and deep learning',['PyTorch','TensorFlow','Keras','scikit-learn','Ultralytics','RT-DETR','YOLOv8']],['Data and statistics',['pandas','NumPy','SciPy','SymPy']],['Visualisation',['Matplotlib','Seaborn']],['Apps and tools',['Flask','Jupyter','Google Colab','Git','GitHub','Codespaces']]];
+
+const bars=list=>list.map(([n,v],i)=>`<div class="bar${i===list.length-1?' win':''}"><div class="lab"><span>${n}</span><b>${v.toFixed(3)}</b></div><div class="tr"><div class="fill" style="width:${(v/0.24*100).toFixed(1)}%"></div></div></div>`).join('');
+document.getElementById('bars').innerHTML=bars(RES);
+
+const cardHTML=(p,big)=>`<div class="tiltwrap"><button class="card${big?' big':''}" type="button" data-id="${p.id}" aria-label="Open ${p.title}">
+  <span class="glare"></span><span class="open">Open ↗</span>
+  <div class="ico">${ICON[p.icon]}</div>
+  <h4>${p.title}</h4><p>${p.short}</p>
+  <div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+</button></div>`;
+
+document.getElementById('featCard').innerHTML=cardHTML(FEAT,true);
+document.getElementById('t1').innerHTML=MODS.filter(m=>m.term===1).map(m=>cardHTML(m)).join('');
+document.getElementById('t2').innerHTML=MODS.filter(m=>m.term===2).map(m=>cardHTML(m)).join('');
+document.getElementById('sk').innerHTML=SK.map(([a,b])=>`<div><b>${a}</b><span>${b.map(x=>`<i>${x}</i>`).join('')}</span></div>`).join('');
+
+const ALL=[FEAT,...MODS];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* 3D tilt */
+document.querySelectorAll('.card').forEach(c=>{
+  c.addEventListener('pointermove',e=>{
+    if(reduce||e.pointerType==='touch')return;
+    const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+    c.style.transform=`rotateX(${(0.5-y)*14}deg) rotateY(${(x-0.5)*16}deg) translateZ(10px)`;
+    c.style.setProperty('--gx',x*100+'%');c.style.setProperty('--gy',y*100+'%');
+  });
+  c.addEventListener('pointerleave',()=>{c.style.transform=''});
+  c.addEventListener('click',()=>openCard(c));
+});
+
+/* 3D flip-open */
+let busy=false;
+function detailHTML(p){
+  return `<div class="dt"><span class="tag">${p.id===FEAT.id?'Featured project':'Term '+p.term+' module'}</span>
+  <h3>${p.title}</h3><p class="lead">${p.lead}</p>
+  ${p.results?'<h5>Test results (mAP@0.5)</h5>'+bars(RES)+'<p class="note">RT-DETR-L: recall 0.280, mAP@0.5:0.95 0.090. Slower on CPU (about 2.3 s per large image vs 0.19 s for YOLOv8n).</p>':''}
+  <h5>What I did</h5><ul>${p.points.map(x=>`<li>${x}</li>`).join('')}</ul>
+  <h5>Inside the repository</h5><div class="files">${p.files.map(f=>`<span>${f}</span>`).join('')}</div>
+  <h5>Tools</h5><div>${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div></div>
+  <div class="dbar"><a class="btn main" href="https://github.com/jprasad888/${p.id}" target="_blank" rel="noopener">Open on GitHub</a><button class="x" type="button" aria-label="Close">×</button></div>`;
+}
+function target(){
+  const w=Math.min(760,innerWidth-32),h=Math.min(640,innerHeight-96);
+  return {left:(innerWidth-w)/2,top:(innerHeight-h)/2+24,width:w,height:h};
+}
+function place(el,r){for(const k of['left','top','width','height'])el.style[k]=r[k]+'px'}
+function openCard(card){
+  if(busy)return;busy=true;
+  const p=ALL.find(x=>x.id===card.dataset.id);
+  card.style.transform='';
+  const r=card.getBoundingClientRect();
+  const ov=document.createElement('div');ov.className='ov';
+  const fl=document.createElement('div');fl.className='fl';fl.setAttribute('role','dialog');fl.setAttribute('aria-modal','true');fl.setAttribute('aria-label',p.title);
+  fl.innerHTML=`<div class="in"><div class="face front">${card.outerHTML}</div><div class="face back">${detailHTML(p)}</div></div>`;
+  place(fl,r);
+  document.body.append(ov,fl);
+  card.style.visibility='hidden';
+  document.body.style.overflow='hidden';
+  fl.getBoundingClientRect();
+  requestAnimationFrame(()=>{ov.classList.add('on');place(fl,target());fl.classList.add('flip');});
+  const close=()=>{
+    if(busy)return;busy=true;
+    const r2=card.getBoundingClientRect();
+    fl.classList.remove('flip');place(fl,r2);ov.classList.remove('on');
+    setTimeout(()=>{ov.remove();fl.remove();card.style.visibility='';document.body.style.overflow='';busy=false;card.focus();},reduce?0:760);
+    removeEventListener('keydown',esc);
+  };
+  const esc=e=>{if(e.key==='Escape')close()};
+  addEventListener('keydown',esc);
+  ov.addEventListener('click',close);
+  fl.querySelector('.x').addEventListener('click',close);
+  setTimeout(()=>{busy=false;fl.querySelector('.x').focus({preventScroll:true})},reduce?0:720);
+}
+
+document.getElementById('copyMail').addEventListener('click',async e=>{
+  try{await navigator.clipboard.writeText('jyothiprasad488@gmail.com');e.target.textContent='Copied'}catch{e.target.textContent='jyothiprasad488@gmail.com'}
+});
+
+/* Hero 3D scene: drone scanning a road */
+const stage=document.getElementById('stage');
+if(window.THREE){try{
+  const R=new THREE.WebGLRenderer({antialias:true,alpha:true});
+  R.setPixelRatio(Math.min(devicePixelRatio,2));
+  stage.prepend(R.domElement);
+  const S=new THREE.Scene();S.fog=new THREE.Fog(0x07101f,14,34);
+  const C=new THREE.PerspectiveCamera(42,1,0.1,100);
+  S.add(new THREE.HemisphereLight(0xbcd8ff,0x0a1530,0.9));
+  const sun=new THREE.DirectionalLight(0xffffff,0.9);sun.position.set(5,10,4);S.add(sun);
+
+  const ground=new THREE.Mesh(new THREE.PlaneGeometry(60,80),new THREE.MeshLambertMaterial({color:0x0c1d38}));
+  ground.rotation.x=-Math.PI/2;ground.position.y=-0.01;S.add(ground);
+  const road=new THREE.Mesh(new THREE.PlaneGeometry(6,80),new THREE.MeshLambertMaterial({color:0x26324a}));
+  road.rotation.x=-Math.PI/2;S.add(road);
+  for(const x of[-3.05,3.05]){const e=new THREE.Mesh(new THREE.BoxGeometry(0.1,0.02,80),new THREE.MeshBasicMaterial({color:0x8fa6c8}));e.position.set(x,0.01,0);S.add(e)}
+
+  const movers=[];
+  const dashM=new THREE.MeshBasicMaterial({color:0xdfe7f3});
+  for(let i=0;i<14;i++){const d=new THREE.Mesh(new THREE.BoxGeometry(0.14,0.02,1.2),dashM);d.position.set(0,0.012,-30+i*3);S.add(d);movers.push({o:d})}
+
+  function label(text,col){
+    const cv=document.createElement('canvas');cv.width=256;cv.height=64;const g=cv.getContext('2d');
+    g.fillStyle=col;g.fillRect(0,0,256,64);g.fillStyle='#04101f';g.font='600 30px Inter, sans-serif';g.fillText(text,14,43);
+    const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),transparent:true,depthTest:false}));
+    sp.scale.set(1.6,0.4,1);return sp;
+  }
+  const crackM=new THREE.LineBasicMaterial({color:0x0b1220});
+  const DMG=[['Pothole 0.81',0xff6b5a,'#ff6b5a','p'],['Crack 0.74',0x3b9bff,'#3b9bff','c'],['Alligator 0.68',0xff6b5a,'#ff6b5a','a'],['Crack 0.77',0x3b9bff,'#3b9bff','c'],['Repair 0.70',0x7cc4ff,'#7cc4ff','r']];
+  DMG.forEach(([t,hex,css,k],i)=>{
+    const grp=new THREE.Group();
+    let w=1.4,d=1.4;
+    if(k==='p'){const h=new THREE.Mesh(new THREE.CircleGeometry(0.45,24),new THREE.MeshBasicMaterial({color:0x0b1220}));h.rotation.x=-Math.PI/2;h.position.y=0.015;grp.add(h);w=d=1.2}
+    else if(k==='r'){const h=new THREE.Mesh(new THREE.PlaneGeometry(1.3,0.9),new THREE.MeshLambertMaterial({color:0x354560}));h.rotation.x=-Math.PI/2;h.position.y=0.014;grp.add(h);w=1.6;d=1.2}
+    else{
+      const n=k==='a'?5:1;
+      for(let j=0;j<n;j++){const pts=[];let x=-0.7,z=(j-n/2)*0.2+(Math.random()-0.5)*0.2;for(let s=0;s<9;s++){pts.push(new THREE.Vector3(x,0.016,z));x+=0.18;z+=(Math.random()-0.5)*0.3}grp.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),crackM))}
+      w=1.8;d=k==='a'?1.4:0.9;
+    }
+    const box=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(w,0.5,d)),new THREE.LineBasicMaterial({color:hex,transparent:true,opacity:0}));
+    box.position.y=0.25;grp.add(box);
+    const lb=label(t,css);lb.position.set(0,0.85,0);lb.material.opacity=0;grp.add(lb);
+    grp.position.set((i%2?1:-1)*(0.8+Math.random()*1.1),0,-30+i*6.5);
+    grp.rotation.y=(Math.random()-0.5)*0.6;
+    S.add(grp);movers.push({o:grp,box,lb});
+  });
+
+  const drone=new THREE.Group();
+  const bodyM=new THREE.MeshStandardMaterial({color:0xe6edf7,roughness:0.5,metalness:0.2});
+  drone.add(new THREE.Mesh(new THREE.BoxGeometry(0.7,0.18,0.7),bodyM));
+  const cam=new THREE.Mesh(new THREE.SphereGeometry(0.13,16,12),new THREE.MeshStandardMaterial({color:0x10203d,roughness:0.3}));cam.position.y=-0.14;drone.add(cam);
+  const rotors=[];
+  for(const[sx,sz]of[[1,1],[1,-1],[-1,1],[-1,-1]]){
+    const arm=new THREE.Mesh(new THREE.BoxGeometry(0.9,0.06,0.08),bodyM);arm.position.set(sx*0.4,0.02,sz*0.4);arm.rotation.y=sx*sz>0?-Math.PI/4:Math.PI/4;drone.add(arm);
+    const hub=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,0.12,12),new THREE.MeshStandardMaterial({color:0x1e6fd9}));hub.position.set(sx*0.72,0.08,sz*0.72);drone.add(hub);
+    const r=new THREE.Mesh(new THREE.CylinderGeometry(0.42,0.42,0.01,24),new THREE.MeshBasicMaterial({color:0x9ec9ff,transparent:true,opacity:0.28}));r.position.set(sx*0.72,0.15,sz*0.72);drone.add(r);rotors.push(r);
+  }
+  const led=new THREE.Mesh(new THREE.SphereGeometry(0.05,8,8),new THREE.MeshBasicMaterial({color:0x3ddc84}));led.position.set(0,0.1,0.36);drone.add(led);
+  const cone=new THREE.Mesh(new THREE.ConeGeometry(2.1,3.2,32,1,true),new THREE.MeshBasicMaterial({color:0x3b9bff,transparent:true,opacity:0.1,side:THREE.DoubleSide,depthWrite:false}));
+  cone.position.y=-1.65;drone.add(cone);
+  const ring=new THREE.Mesh(new THREE.RingGeometry(1.95,2.1,48),new THREE.MeshBasicMaterial({color:0x3b9bff,transparent:true,opacity:0.5,side:THREE.DoubleSide}));
+  ring.rotation.x=-Math.PI/2;S.add(ring);
+  drone.position.set(0,3.3,0);S.add(drone);
+
+  let yaw=0.55,pitch=0.5,ty=0.55,tp=0.5,drag=null;
+  stage.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,yaw:ty,pitch:tp};stage.setPointerCapture(e.pointerId)});
+  stage.addEventListener('pointermove',e=>{if(!drag)return;ty=drag.yaw-(e.clientX-drag.x)*0.005;tp=Math.max(0.2,Math.min(1.1,drag.pitch+(e.clientY-drag.y)*0.004))});
+  stage.addEventListener('pointerup',()=>{drag=null});
+  stage.style.touchAction='pan-y';stage.style.cursor='grab';
+
+  const resize=()=>{const w=stage.clientWidth,h=stage.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.updateProjectionMatrix()};
+  const ro=new ResizeObserver(resize);ro.observe(stage);resize();
+
+  let visible=true;const io=new IntersectionObserver(es=>{visible=es[0].isIntersecting});io.observe(stage);
+  let last=performance.now(),t=0;
+  function frame(now){
+    const dt=Math.min(0.05,(now-last)/1000);last=now;
+    if(visible){
+      t+=dt;
+      yaw+=(ty-yaw)*0.08;pitch+=(tp-pitch)*0.08;
+      if(!drag&&!reduce)ty+=dt*0.04;
+      const rad=10.5;
+      C.position.set(Math.sin(yaw)*rad*Math.cos(pitch),2+Math.sin(pitch)*rad*0.7,Math.cos(yaw)*rad*Math.cos(pitch));
+      C.lookAt(0,1.3,-0.5);
+      drone.position.y=3.3+Math.sin(t*1.6)*0.12;drone.rotation.z=Math.sin(t*1.1)*0.04;
+      rotors.forEach(r=>r.rotation.y+=dt*40);
+      ring.scale.setScalar(1+Math.sin(t*3)*0.03);
+      const sp=reduce?0:2.2;
+      for(const m of movers){
+        m.o.position.z+=sp*dt;if(m.o.position.z>12)m.o.position.z-=42;
+        if(m.box){const near=Math.max(0,1-Math.abs(m.o.position.z)/2.6);const vis=Math.max(m.seen||0,near);m.seen=m.o.position.z<-3?0:vis;m.box.material.opacity=m.seen;m.lb.material.opacity=m.seen;}
+      }
+      R.render(S,C);
+    }
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}catch(err){stage.style.background='radial-gradient(circle at 50% 40%,#1e6fd9,#07101f 70%)'}}
+}
+</script>
+</body>
+</html>
